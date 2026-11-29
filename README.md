@@ -10,9 +10,9 @@
 
 This project aims to solve the problem proposed in the Urban Elements ReID Challenge 2026: the visual re-identification of urban infrastructure and traffic signs. The task is to match images of the exact same physical object taken under varying lighting, camera angles, and weather conditions. Because standard signs share identical designs, the model cannot rely on general object categories; it must instead detect unique visual signatures like surface wear, scratches, stickers, and mounting hardware. For each query image, the system searches an unindexed gallery database and returns the top 100 candidate matches, evaluated by mean Average Precision (mAP). The primary goal is help automate municipal asset tracking and street infrastructure maintenance.
 
+ipynb: **`UREID_full_solution.ipynb`**
 
-The complete re-identification model is implemented in UREID_full_solution.ipynb. The notebook can be executed in Google Colab or any local Jupyter environment.
-**`UREID_full_solution.ipynb`** – Contains the complete re-identification pipeline, covering the following steps:
+**`UREID_full_solution.ipynb`** covers the following steps:
 - Dataset download and preparation
 - Data analysis and visualization
 - Training, validation and test set split
